@@ -1,10 +1,40 @@
-# Tools for AI agents and everyday use
+# Tools for AI agents — and for getting things done without one
 
-Open-source and source-available tools. Most are MCP servers you can wire straight into an agent. A few run entirely on their own, no AI required.
+Small, sharp command-line and MCP tools. Most wire straight into an agent
+(Claude Code, Cursor, Codex); a few just run on their own. What they share:
+they work locally, need no API keys, and keep your data on your machine.
 
-I build these mostly for the fun of it: small, sharp tools for my own workflows, released once they are useful enough that someone else might want them too.
+I build these mostly for the fun of it — for my own workflows, released once
+they turn out useful enough that someone else might want them too.
 
 Browse them all at [mikkoparkkola.github.io](https://mikkoparkkola.github.io).
+
+## For AI agents
+
+| Tool | License | Platform | What it does |
+|------|---------|----------|--------------|
+| [mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) | Dual (`MIT` + `PolyForm-NC` EE) | macOS, Linux | Puts one endpoint in front of all your MCP servers and sends the model about 95% fewer tool tokens. |
+| [trvl](https://github.com/MikkoParkkola/trvl) | `PolyForm-NC` | macOS, Linux | Travel search across flights, hotels, trains, and ferries, with price alerts. One natural-language `travel` tool, no API keys. |
+| [nab](https://github.com/MikkoParkkola/nab) | Mixed (`MIT` + `PolyForm-NC` EE) | macOS, Linux | Turns any URL into clean markdown for an LLM. Real cookie auth, anti-bot reach, prompt-injection defense on by default, and on-device transcription and OCR. |
+| [axterminator](https://github.com/MikkoParkkola/axterminator) | `PolyForm-NC` | macOS | Eyes and hands for macOS agents: 30 tools for background GUI control, plus audio and camera capture. |
+| [glyphdown](https://github.com/MikkoParkkola/glyphdown) | `PolyForm-NC` | macOS, Linux | Cuts Claude Code token cost by compressing tool output and deduping context, all on device. Stacks on prompt caching. |
+| [anti-ai-tell](https://github.com/MikkoParkkola/anti-ai-tell) | `MIT` | Any AI client | Keeps AI-assisted writing from reading like a bot, with prompt rules, a linter, and a checklist. |
+
+## Run on their own — no AI required
+
+| Tool | License | Platform | What it does |
+|------|---------|----------|--------------|
+| [nowifi](https://github.com/MikkoParkkola/nowifi) | `AGPL-3.0` | macOS, Linux | Stuck behind a hotel or airport wifi login? One command clears it with 27 techniques, and restores your network on Ctrl+C. |
+| [translate-browser-extension](https://github.com/MikkoParkkola/translate-browser-extension) | `GPL-3.0-or-later` | Chrome, Firefox | Full-page translation that reaches the dynamically loaded content other translators skip. An optional on-device model keeps the text in your browser. |
+
+**On licensing.** The tools marked PolyForm Noncommercial are free for personal
+and non-commercial use. If a company uses one to make or save money, a
+commercial license funds the work that keeps it going, which only seems fair.
+Everything else here is MIT, GPL, or AGPL; use it as those licenses allow.
+
+## Install
+
+Homebrew, for the binaries:
 
 ```bash
 brew tap MikkoParkkola/tap && brew install trvl mcp-gateway nab nowifi
@@ -16,66 +46,24 @@ brew tap MikkoParkkola/tap && brew install trvl mcp-gateway nab nowifi
 brew install axterminator
 ```
 
-Some tools are also Claude Code plugins. Add the marketplace once, then install any of them:
+Some tools ship as Claude Code plugins instead. Add the marketplace once, then install any of them:
 
 ```bash
 claude plugin marketplace add MikkoParkkola/claude-marketplace
 claude plugin install glyphdown   # or: trvl, anti-ai-tell
 ```
 
-## No AI needed
-
-Some of these are just good standalone tools:
-
-- **Stuck behind a hotel or airport wifi login?** [nowifi](https://github.com/MikkoParkkola/nowifi) — one command and you are online.
-- **Content your translator skips?** [translate-browser-extension](https://github.com/MikkoParkkola/translate-browser-extension) — translates dynamically loading content that Google Translate and built-in browser translators leave untouched, and can run on-device so nothing leaves your browser.
-- **Planning a trip?** [trvl](https://github.com/MikkoParkkola/trvl) — flights, hotels, trains, ferries, price alerts. No API keys.
-
-## Start with the right repo
-
-- **One endpoint for many AI tools:** [mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway)
-- **Travel search and trip planning:** [trvl](https://github.com/MikkoParkkola/trvl)
-- **Authenticated web fetch, local transcription, or URL watching:** [nab](https://github.com/MikkoParkkola/nab)
-- **macOS GUI automation:** [axterminator](https://github.com/MikkoParkkola/axterminator)
-- **Captive portal bypass:** [nowifi](https://github.com/MikkoParkkola/nowifi)
-- **Cut your Claude Code token bill:** [glyphdown](https://github.com/MikkoParkkola/glyphdown)
-- **Translate the pages other translators fail on, privately:** [translate-browser-extension](https://github.com/MikkoParkkola/translate-browser-extension)
-- **Stop your prose reading like a bot wrote it:** [anti-ai-tell](https://github.com/MikkoParkkola/anti-ai-tell)
-
-| Tool | License | Platform | What it does |
-|------|---------|----------|--------------|
-| [trvl](https://github.com/MikkoParkkola/trvl) | Source-available (`PolyForm-Noncommercial-1.0.0`) | macOS, Linux | Travel search and planning -- flights, hotels, trains, ferries, price alerts. 1 smart `travel` MCP tool, natural language, no API keys. |
-| [axterminator](https://github.com/MikkoParkkola/axterminator) | Source-available (`PolyForm-Noncommercial-1.0.0`) | macOS | macOS GUI automation -- 30 tools, background interaction, audio/camera capture. |
-| [mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) | Dual-license (`MIT` + `PolyForm NC` EE modules) | macOS, Linux | Universal MCP gateway -- single endpoint, fixed small tool surface, many backends. |
-| [nab](https://github.com/MikkoParkkola/nab) | Mixed per-file (`MIT` + `PolyForm-NC`) | macOS, Linux | Token-lean web fetch for LLMs -- cookies, anti-bot reach, transcription, URL watching. |
-| [nowifi](https://github.com/MikkoParkkola/nowifi) | Open source (`AGPL-3.0-only`) | macOS, Linux | Captive portal bypass -- one command, 27 techniques, auto-restores on Ctrl+C. |
-| [glyphdown](https://github.com/MikkoParkkola/glyphdown) | Source-available (`PolyForm-Noncommercial-1.0.0`) | macOS, Linux | Token-cost reduction for Claude Code -- lossless output compression, context dedup, stacks on prompt caching. |
-| [translate-browser-extension](https://github.com/MikkoParkkola/translate-browser-extension) | Open source (`GPL-3.0-or-later`) | Chrome, Firefox | Full-page translation -- 10+ providers. Handles pages built-in translators fail on; optional on-device model keeps your data off third-party servers. |
-| [anti-ai-tell](https://github.com/MikkoParkkola/anti-ai-tell) | Open source (`MIT`) | Any AI client | Writing discipline for AI-assisted prose -- prompt constraints, linter, judgment checklist. |
-
-## Install with your AI agent
-
-Most of these install and wire themselves. Point your agent (Claude Code, Cursor, Windsurf, Codex, or anything with terminal access) at a repo and let it do the work:
+**Or let your agent do it.** Point Claude Code, Cursor, Windsurf, or Codex at a repo:
 
 > Read https://github.com/MikkoParkkola/trvl and install it for me.
 
-Swap the URL for any tool on this page. Your agent reads that repo's README, installs the binary, sets up the connection, and verifies it. Usually under a minute.
+Swap the URL for any tool above. The agent reads the README, installs the
+binary, wires up the connection, and verifies it. Usually under a minute.
 
-**Install the whole set in one prompt:**
-
-> Install these tools for me. For each one, read the repo's README first, then follow its setup steps: github.com/MikkoParkkola/trvl, github.com/MikkoParkkola/mcp-gateway, github.com/MikkoParkkola/nab, github.com/MikkoParkkola/nowifi, github.com/MikkoParkkola/axterminator, github.com/MikkoParkkola/glyphdown
-
-**Rather do it by hand?** Each repo's README has copy-paste commands. To use `mcp-gateway` as a single front door for everything, the client entry is:
+To put `mcp-gateway` in front of everything, add this to your client:
 
 ```json
-{
-  "mcpServers": {
-    "gateway": { "type": "http", "url": "http://localhost:39400/mcp" }
-  }
-}
+{ "mcpServers": { "gateway": { "type": "http", "url": "http://localhost:39400/mcp" } } }
 ```
 
-## Links
-
-- [Homebrew Tap](https://github.com/MikkoParkkola/homebrew-tap)
-- [trvl](https://github.com/MikkoParkkola/trvl) -- [axterminator](https://github.com/MikkoParkkola/axterminator) -- [mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) -- [nab](https://github.com/MikkoParkkola/nab) -- [nowifi](https://github.com/MikkoParkkola/nowifi) -- [glyphdown](https://github.com/MikkoParkkola/glyphdown) -- [translate-browser-extension](https://github.com/MikkoParkkola/translate-browser-extension) -- [anti-ai-tell](https://github.com/MikkoParkkola/anti-ai-tell)
+[Homebrew tap](https://github.com/MikkoParkkola/homebrew-tap)
