@@ -13,7 +13,7 @@ Browse them all at [mikkoparkkola.github.io](https://mikkoparkkola.github.io).
 
 | Tool | License | Platform | What it does |
 |------|---------|----------|--------------|
-| [mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) | Dual (`MIT` + `PolyForm-NC` EE) | macOS, Linux | Puts one endpoint in front of all your MCP servers and sends the model about 95% fewer tool tokens. |
+| [mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) | Dual (`MIT` + `PolyForm-NC` EE) | macOS, Linux | Puts one endpoint in front of all your MCP servers and sends the model about 89% fewer tool tokens. |
 | [trvl](https://github.com/MikkoParkkola/trvl) | `PolyForm-NC` | macOS, Linux | Travel search across flights, hotels, trains, and ferries, with price alerts. One natural-language `travel` tool, no API keys. |
 | [nab](https://github.com/MikkoParkkola/nab) | Mixed (`MIT` + `PolyForm-NC` EE) | macOS, Linux | Turns any URL into clean markdown for an LLM. Real cookie auth, anti-bot reach, prompt-injection defense on by default, and on-device transcription and OCR. |
 | [axterminator](https://github.com/MikkoParkkola/axterminator) | `PolyForm-NC` | macOS | Eyes and hands for macOS agents: 30 tools for background GUI control, plus audio and camera capture. |
@@ -28,9 +28,11 @@ Browse them all at [mikkoparkkola.github.io](https://mikkoparkkola.github.io).
 | [translate-browser-extension](https://github.com/MikkoParkkola/translate-browser-extension) | `GPL-3.0-or-later` | Chrome, Firefox | Full-page translation that reaches the dynamically loaded content other translators skip. An optional on-device model keeps the text in your browser. |
 
 **On licensing.** The tools marked PolyForm Noncommercial are free for personal
-and non-commercial use. If a company uses one to make or save money, a
+and non-commercial use. If a company uses one to make money or save money, a
 commercial license funds the work that keeps it going, which only seems fair.
-Everything else here is MIT, GPL, or AGPL; use it as those licenses allow.
+mcp-gateway and nab are MIT at the core, free to use commercially, with only
+their enterprise add-on files under that same non-commercial term. The rest use
+MIT, GPL, and AGPL; use them as those licenses allow.
 
 ## Install
 
