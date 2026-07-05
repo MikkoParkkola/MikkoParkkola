@@ -34,6 +34,13 @@ mcp-gateway and nab are MIT at the core, free to use commercially, with only
 their enterprise add-on files under that same non-commercial term. The rest use
 MIT, GPL, and AGPL; use them as those licenses allow.
 
+## On the web
+
+Not everything is a download. [**fupit**](https://fupit.com) shows where the
+climate stays livable — projections for any place on Earth, year by year to
+2100, with every number traceable to public climate science. No install, just
+open it. [Source](https://github.com/MikkoParkkola/climate), AGPL-3.0.
+
 ## Install
 
 Homebrew, for the binaries:
