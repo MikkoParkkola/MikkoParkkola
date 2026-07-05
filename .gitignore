@@ -1,1 +1,6 @@
 .DS_Store
+
+# Local AI-agent tooling scaffolding (GitNexus, not useful to public contributors)
+.agents/
+AGENTS.md
+CLAUDE.md
