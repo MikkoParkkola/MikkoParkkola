@@ -4,7 +4,7 @@ Small, sharp command-line and MCP tools. Most wire straight into an agent
 (Claude Code, Cursor, Codex); a few just run on their own. What they share:
 they work locally, need no API keys, and keep your data on your machine.
 
-I build these mostly for the fun of it — for my own workflows, released once
+I build these mostly for the fun of it; for my own workflows, released once
 they turn out useful enough that someone else might want them too.
 
 Browse them all at [mikkoparkkola.github.io](https://mikkoparkkola.github.io).
