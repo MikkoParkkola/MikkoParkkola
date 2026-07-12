@@ -13,7 +13,7 @@ Browse them all at [mikkoparkkola.github.io](https://mikkoparkkola.github.io).
 
 | Tool | License | Platform | What it does |
 |------|---------|----------|--------------|
-| [mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) | Dual (`MIT` + `PolyForm-NC` EE) | macOS, Linux | Puts one endpoint in front of all your MCP servers and sends the model about 89% fewer tool tokens. |
+| [mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) | Dual (`MIT` + `PolyForm-NC` EE) | macOS, Linux | Puts one endpoint in front of unlimited MCP servers and keeps the model's tool-token cost flat however many you add. About 89% less on a 100-tool stack, and more as you grow. |
 | [trvl](https://github.com/MikkoParkkola/trvl) | `PolyForm-NC` | macOS, Linux | Travel search across flights, hotels, trains, and ferries, with price alerts. One natural-language `travel` tool, no API keys. |
 | [nab](https://github.com/MikkoParkkola/nab) | Mixed (`MIT` + `PolyForm-NC` EE) | macOS, Linux | Turns any URL into clean markdown for an LLM. Real cookie auth, anti-bot reach, prompt-injection defense on by default, and on-device transcription and OCR. |
 | [axterminator](https://github.com/MikkoParkkola/axterminator) | `PolyForm-NC` | macOS | Eyes and hands for macOS agents: 30 tools for background GUI control, plus audio and camera capture. |
