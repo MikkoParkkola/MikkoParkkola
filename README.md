@@ -13,7 +13,7 @@ Browse them all at [mikkoparkkola.github.io](https://mikkoparkkola.github.io).
 
 | Tool | License | Platform | What it does |
 |------|---------|----------|--------------|
-| [mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) | Dual (`MIT` + `PolyForm-NC` EE) | macOS, Linux | Puts one endpoint in front of unlimited MCP servers and keeps the model's tool-token cost flat however many you add. About 89% less on a 100-tool stack, and more as you grow. |
+| [mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) | Mixed (`MIT` + `PolyForm-NC` EE) | macOS, Linux | Puts one endpoint in front of unlimited MCP servers and keeps the model's tool-token cost flat however many you add. About 89% less on a 100-tool stack, and more as you grow. |
 | [trvl](https://github.com/MikkoParkkola/trvl) | `PolyForm-NC` | macOS, Linux | Travel search across flights, hotels, trains, and ferries, with price alerts. One natural-language `travel` tool, no API keys. |
 | [nab](https://github.com/MikkoParkkola/nab) | Mixed (`MIT` + `PolyForm-NC` EE) | macOS, Linux | Turns any URL into clean markdown for an LLM. Real cookie auth, anti-bot reach, prompt-injection defense on by default, and on-device transcription and OCR. |
 | [axterminator](https://github.com/MikkoParkkola/axterminator) | `PolyForm-NC` | macOS | Eyes and hands for macOS agents: 30 tools for background GUI control, plus audio and camera capture. |
@@ -30,9 +30,12 @@ Browse them all at [mikkoparkkola.github.io](https://mikkoparkkola.github.io).
 **On licensing.** The tools marked PolyForm Noncommercial are free for personal
 and non-commercial use. If a company uses one to make money or save money, a
 commercial license funds the work that keeps it going, which only seems fair.
-mcp-gateway and nab are MIT at the core, free to use commercially, with only
-their enterprise add-on files under that same non-commercial term. The rest use
-MIT, GPL, and AGPL; use them as those licenses allow.
+nab has an MIT core: fetch, analyze, watch, and the MCP server are free to use
+commercially, with only its authenticated-reach and anti-bot add-ons under the
+non-commercial term. mcp-gateway works the other way round: the runnable gateway
+is PolyForm Noncommercial, with a small MIT core of generic building blocks that
+is not a gateway on its own. The rest use MIT, GPL, and AGPL; use them as those
+licenses allow.
 
 ## On the web
 
