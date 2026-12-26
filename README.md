@@ -14,8 +14,8 @@ Browse them all at [mikkoparkkola.github.io](https://mikkoparkkola.github.io).
 | Tool | License | Platform | What it does |
 |------|---------|----------|--------------|
 | [mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) | Mixed (`MIT` + `PolyForm-NC` EE) | macOS, Linux | Puts one endpoint in front of unlimited MCP servers and keeps the model's tool-token cost flat however many you add. About 89% less on a 100-tool stack, and more as you grow. |
-| [trvl](https://github.com/MikkoParkkola/trvl) | `PolyForm-NC` | macOS, Linux | Travel search across flights, hotels, trains, and ferries, with price alerts. One natural-language `travel` tool, no API keys. |
-| [nab](https://github.com/MikkoParkkola/nab) | Mixed (`MIT` + `PolyForm-NC` EE) | macOS, Linux | Turns any URL into clean markdown for an LLM. Real cookie auth, anti-bot reach, prompt-injection defense on by default, and on-device transcription and OCR. |
+| [trvl](https://github.com/MikkoParkkola/trvl) | `PolyForm-NC` | macOS, Linux, Windows | Travel search across flights, hotels, trains, buses, ferries, and cars, with price alerts. One natural-language `travel` tool, no personal API key for the default search. |
+| [nab](https://github.com/MikkoParkkola/nab) | Mixed (`MIT` + `PolyForm-NC` EE) | macOS, Linux, Windows | Any URL in, structured text an LLM can use out: web pages, documents, feeds, pictures, audio and video. Few tokens, on your own machine. Uses your browser logins and screens pages for hidden instructions. |
 | [axterminator](https://github.com/MikkoParkkola/axterminator) | `PolyForm-NC` | macOS | Eyes and hands for macOS agents: 30 tools for background GUI control, plus audio and camera capture. |
 | [glyphdown](https://github.com/MikkoParkkola/glyphdown) | `PolyForm-NC` | macOS, Linux | Cuts Claude Code token cost by compressing tool output and deduping context, all on device. Stacks on prompt caching. |
 | [anti-ai-tell](https://github.com/MikkoParkkola/anti-ai-tell) | `MIT` | Any AI client | Keeps AI-assisted writing from reading like a bot, with prompt rules, a linter, and a checklist. |
@@ -62,7 +62,7 @@ Some tools ship as Claude Code plugins instead. Add the marketplace once, then i
 
 ```bash
 claude plugin marketplace add MikkoParkkola/claude-marketplace
-claude plugin install glyphdown   # or: trvl, anti-ai-tell
+claude plugin install glyphdown   # or: nab, trvl, anti-ai-tell
 ```
 
 **Or let your agent do it.** Point Claude Code, Cursor, Windsurf, or Codex at a repo:
