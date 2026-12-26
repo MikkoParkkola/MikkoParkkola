@@ -1,4 +1,4 @@
-# Tools for AI agents — and for getting things done without one
+# Tools for AI agents, and for getting things done without one
 
 Small, sharp command-line and MCP tools. Most wire straight into an agent
 (Claude Code, Cursor, Codex); a few just run on their own. What they share:
@@ -13,14 +13,14 @@ Browse them all at [mikkoparkkola.github.io](https://mikkoparkkola.github.io).
 
 | Tool | License | Platform | What it does |
 |------|---------|----------|--------------|
-| [mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) | Mixed (`MIT` + `PolyForm-NC` EE) | macOS, Linux | Puts one endpoint in front of unlimited MCP servers and keeps the model's tool-token cost flat however many you add. About 89% less on a 100-tool stack, and more as you grow. |
+| [mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) | `PolyForm-NC` | macOS, Linux, Windows | Puts one endpoint in front of unlimited MCP servers and keeps the size of the tool definitions flat however many you add. About 90% smaller on a 100-tool stack ([modeled](https://github.com/MikkoParkkola/mcp-gateway/blob/main/docs/BENCHMARKS.md)). |
 | [trvl](https://github.com/MikkoParkkola/trvl) | `PolyForm-NC` | macOS, Linux, Windows | Travel search across flights, hotels, trains, buses, ferries, and cars, with price alerts. One natural-language `travel` tool, no personal API key for the default search. |
 | [nab](https://github.com/MikkoParkkola/nab) | Mixed (`MIT` + `PolyForm-NC` EE) | macOS, Linux, Windows | Any URL in, structured text an LLM can use out: web pages, documents, feeds, pictures, audio and video. Few tokens, on your own machine. Uses your browser logins and screens pages for hidden instructions. |
 | [axterminator](https://github.com/MikkoParkkola/axterminator) | `PolyForm-NC` | macOS | Eyes and hands for macOS agents: 30 tools for background GUI control, plus audio and camera capture. |
 | [glyphdown](https://github.com/MikkoParkkola/glyphdown) | `PolyForm-NC` | macOS, Linux | Cuts Claude Code token cost by compressing tool output and deduping context, all on device. Stacks on prompt caching. |
 | [anti-ai-tell](https://github.com/MikkoParkkola/anti-ai-tell) | `MIT` | Any AI client | Keeps AI-assisted writing from reading like a bot, with prompt rules, a linter, and a checklist. |
 
-## Run on their own — no AI required
+## Run on their own, no AI required
 
 | Tool | License | Platform | What it does |
 |------|---------|----------|--------------|
@@ -32,15 +32,14 @@ and non-commercial use. If a company uses one to make money or save money, a
 commercial license funds the work that keeps it going, which only seems fair.
 nab has an MIT core: fetch, analyze, watch, and the MCP server are free to use
 commercially, with only its authenticated-reach and anti-bot add-ons under the
-non-commercial term. mcp-gateway works the other way round: the runnable gateway
-is PolyForm Noncommercial, with a small MIT core of generic building blocks that
-is not a gateway on its own. The rest use MIT, GPL, and AGPL; use them as those
-licenses allow.
+non-commercial term. mcp-gateway releases before 4.0 also contain a small set of
+MIT-licensed files. The rest use MIT, GPL, and AGPL; use them as those licenses
+allow.
 
 ## On the web
 
 Not everything is a download. [**fupit**](https://fupit.com) shows where the
-climate stays livable — projections for any place on Earth, year by year to
+climate stays livable: projections for any place on Earth, year by year to
 2100, with every number traceable to public climate science. No install, just
 open it. [Source](https://github.com/MikkoParkkola/climate), AGPL-3.0.
 
@@ -49,10 +48,12 @@ open it. [Source](https://github.com/MikkoParkkola/climate), AGPL-3.0.
 Homebrew, for the binaries:
 
 ```bash
-brew tap MikkoParkkola/tap && brew install trvl mcp-gateway nab nowifi
+brew tap MikkoParkkola/tap
+brew trust --tap MikkoParkkola/tap   # Homebrew 6.0+
+brew install trvl mcp-gateway nab nowifi
 ```
 
-`axterminator` is macOS-only:
+`axterminator` is macOS-only. After the same first two lines:
 
 ```bash
 brew install axterminator
