@@ -15,7 +15,7 @@ Browse them all at [mikkoparkkola.github.io](https://mikkoparkkola.github.io).
 |------|---------|----------|--------------|
 | [mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) | `PolyForm-NC` | macOS, Linux, Windows | Puts one endpoint in front of unlimited MCP servers and keeps the size of the tool definitions flat however many you add. About 90% smaller on a 100-tool stack ([modeled](https://github.com/MikkoParkkola/mcp-gateway/blob/main/docs/BENCHMARKS.md)). |
 | [trvl](https://github.com/MikkoParkkola/trvl) | `PolyForm-NC` | macOS, Linux, Windows | Travel search across flights, hotels, trains, buses, ferries, and cars, with price alerts. One natural-language `travel` tool, no personal API key for the default search. |
-| [nab](https://github.com/MikkoParkkola/nab) | Mixed (`MIT` + `PolyForm-NC` EE) | macOS, Linux, Windows | Any URL in, structured text an LLM can use out: web pages, documents, feeds, pictures, audio and video. Few tokens, on your own machine. Uses your browser logins and screens pages for hidden instructions. |
+| [nab](https://github.com/MikkoParkkola/nab) | `AGPL-3.0` | macOS, Linux, Windows | Any URL in, structured text an LLM can use out: web pages, documents, feeds, pictures, audio and video. Few tokens, on your own machine. Uses your browser logins and screens pages for hidden instructions. |
 | [axterminator](https://github.com/MikkoParkkola/axterminator) | `PolyForm-NC` | macOS | Eyes and hands for macOS agents: 30 tools for background GUI control, plus audio and camera capture. |
 | [glyphdown](https://github.com/MikkoParkkola/glyphdown) | `PolyForm-NC` | macOS, Linux | Cuts Claude Code token cost by compressing tool output and deduping context, all on device. Stacks on prompt caching. |
 | [anti-ai-tell](https://github.com/MikkoParkkola/anti-ai-tell) | `MIT` | Any AI client | Keeps AI-assisted writing from reading like a bot, with prompt rules, a linter, and a checklist. |
@@ -30,9 +30,9 @@ Browse them all at [mikkoparkkola.github.io](https://mikkoparkkola.github.io).
 **On licensing.** The tools marked PolyForm Noncommercial are free for personal
 and non-commercial use. If a company uses one to make money or save money, a
 commercial license funds the work that keeps it going, which only seems fair.
-nab has an MIT core: fetch, analyze, watch, and the MCP server are free to use
-commercially, with only its authenticated-reach and anti-bot add-ons under the
-non-commercial term. mcp-gateway releases before 4.0 also contain a small set of
+nab is AGPL-3.0 from version 0.16.0: use it for anything, commercial use
+included, and share the source if you pass it on or run a changed version for
+others over a network. Earlier versions keep their licences. mcp-gateway releases before 4.0 also contain a small set of
 MIT-licensed files. The rest use MIT, GPL, and AGPL; use them as those licenses
 allow.
 
