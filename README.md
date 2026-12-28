@@ -24,7 +24,7 @@ Browse them all at [mikkoparkkola.github.io](https://mikkoparkkola.github.io).
 
 | Tool | License | Platform | What it does |
 |------|---------|----------|--------------|
-| [nowifi](https://github.com/MikkoParkkola/nowifi) | `AGPL-3.0` | macOS, Linux | Stuck behind a hotel or airport wifi login? One command clears it with 27 techniques, and restores your network on Ctrl+C. |
+| [nowifi](https://github.com/MikkoParkkola/nowifi) | `AGPL-3.0` | macOS, Linux | Stuck behind a hotel or airport wifi login? One command clears it with 47 techniques, and restores your network on Ctrl+C. |
 | [translate-browser-extension](https://github.com/MikkoParkkola/translate-browser-extension) | `GPL-3.0-or-later` | Chrome, Firefox | Full-page translation that reaches the dynamically loaded content other translators skip. An optional on-device model keeps the text in your browser. |
 
 **On licensing.** The tools marked PolyForm Noncommercial are free for personal
