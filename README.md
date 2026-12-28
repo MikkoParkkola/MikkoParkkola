@@ -13,7 +13,7 @@ Browse them all at [mikkoparkkola.github.io](https://mikkoparkkola.github.io).
 
 | Tool | License | Platform | What it does |
 |------|---------|----------|--------------|
-| [mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) | `PolyForm-NC` | macOS, Linux, Windows | Puts one endpoint in front of unlimited MCP servers and keeps the size of the tool definitions flat however many you add. About 90% smaller on a 100-tool stack ([modeled](https://github.com/MikkoParkkola/mcp-gateway/blob/main/docs/BENCHMARKS.md)). |
+| [mcp-gateway](https://github.com/MikkoParkkola/mcp-gateway) | `PolyForm-NC` | macOS, Linux, Windows | One endpoint for all your MCP servers and APIs. Connect as many tools as you like: they take up one small, fixed part of the context window, so the rest stays free for the actual work. |
 | [trvl](https://github.com/MikkoParkkola/trvl) | `PolyForm-NC` | macOS, Linux, Windows | Travel search across flights, hotels, trains, buses, ferries, and cars, with price alerts. One natural-language `travel` tool, no personal API key for the default search. |
 | [nab](https://github.com/MikkoParkkola/nab) | Mixed (`MIT` + `PolyForm-NC` EE) | macOS, Linux, Windows | Any URL in, structured text an LLM can use out: web pages, documents, feeds, pictures, audio and video. Few tokens, on your own machine. Uses your browser logins and screens pages for hidden instructions. |
 | [axterminator](https://github.com/MikkoParkkola/axterminator) | `PolyForm-NC` | macOS | Eyes and hands for macOS agents: 30 tools for background GUI control, plus audio and camera capture. |
